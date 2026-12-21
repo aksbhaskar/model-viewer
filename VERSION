@@ -1,0 +1,13 @@
+commit 5bdb3e823c5883feeaef87c6a76646a4c176c80a
+Author: Krishna <kgaries.2008@gmail.com>
+Date:   Tue Dec 22 03:07:12 2026 +0530
+
+    fix: preserve pinch-zoom direction when zoom-sensitivity is negative (#5236)
+    
+    * fix: keep pinch-zoom direction consistent for negative zoom-sensitivity
+    
+    * fix: preserve trackpad pinch and zoom() direction for negative zoom-sensitivity
+    
+    ---------
+    
+    Co-authored-by: Diego Teran <dteran@google.com>
